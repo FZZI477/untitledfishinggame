@@ -478,3 +478,11 @@ body[data-location="harvestfalls"] .location-hero {
 @media (prefers-reduced-motion: reduce) {
   .shake-target { animation: none; }
 }
+
+/* --- 16-bit sprites: 40x40 art shown at whole-number scales -------- */
+.bestiary-thumb img, .result-sprite-wrap img {
+  width: 120px; height: 120px; object-fit: contain;   /* 3x */
+  image-rendering: pixelated;
+}
+.inventory-card img { width: 80px; height: 80px; image-rendering: pixelated; } /* 2x */
+.inventory-card { grid-template-columns: 88px minmax(0,1fr) auto; }

@@ -298,7 +298,7 @@ let state = loadState();
     };
 
     function getSpecificFishSprite(name) {
-      return FISHGIVING_NAMES.has(name)?`assets/fishgiving/sprites.svg?v=2#${slugify(name)}`:`assets/fish/${slugify(name)}.png`;
+      return FISHGIVING_NAMES.has(name)?`assets/fishgiving/sprites.svg?v=2#${slugify(name)}`:`assets/fish/${slugify(name)}.png?v=16bit-1`;
     }
 
     function getFishSprite(name, rarity, item = false, condition = "") {
